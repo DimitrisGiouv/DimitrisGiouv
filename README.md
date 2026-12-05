@@ -15,36 +15,30 @@
 
 <hr/>
 
-<table>
-<tr>
-<td width="100%" valign="top">
+<h2 align="center">👨‍💻 About Me</h2>
 
-<h3>👨‍💻 About Me</h3>
-
-<p>
-I'm a software developer passionate about technology,
-problem-solving, and building practical solutions.
+<p align="center">
+  I'm a software developer passionate about technology,
+  problem-solving, and building practical solutions.
 </p>
 
-<p>
-My experience includes Java development, React applications,
-and software quality assurance.
+<p align="center">
+  My experience includes Java development, React applications,
+  and software quality assurance.
 </p>
 
-<p>
-I enjoy exploring new technologies, improving my skills,
-and turning ideas into reality.
+<p align="center">
+  I enjoy exploring new technologies, improving my skills,
+  and turning ideas into reality.
 </p>
 
-<p>
-I believe in continuous learning, clean code,
-and making things happen.
+<p align="center">
+  I believe in continuous learning, clean code,
+  and making things happen.
 </p>
-
-</tr>
-</table>
 
 <hr/>
+
 
 <h3 align="center">🛠️ Technologies & Tools</h3>
 
