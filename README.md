@@ -17,7 +17,7 @@
 
 <table>
 <tr>
-<td width="55%" valign="top">
+<td width="100%" valign="top">
 
 <h3>👨‍💻 About Me</h3>
 
@@ -41,19 +41,6 @@ I believe in continuous learning, clean code,
 and making things happen.
 </p>
 
-</td>
-<td width="45%" valign="top">
-
-<h3>📊 Most Used Languages</h3>
-
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=DimitrisGiouv&layout=compact&theme=github_dark&hide_border=true"
-    alt="Most Used Languages"
-  />
-</p>
-
-</td>
 </tr>
 </table>
 
